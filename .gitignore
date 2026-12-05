@@ -1,4 +1,39 @@
-build
+# Build output
+build/
+Debug/
+Release/
+
+# STM32CubeMX / STM32CubeIDE scratch
 mx.scratch
-!.settings
+
+# Editors / IDEs
 .vscode
+!.settings
+.idea/
+*.iml
+
+# CMake (in case of an in-source or alternate build dir)
+CMakeCache.txt
+CMakeFiles/
+CTestTestfile.cmake
+cmake_install.cmake
+compile_commands.json
+
+# Toolchain / editor junk
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.su
+*.lst
+*.d
+
+# macOS
+.DS_Store
+._*
+
+# Editor swap files
+*.swp
+*~
